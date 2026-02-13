@@ -1,0 +1,2 @@
+# myGitWorkshop
+this is git
